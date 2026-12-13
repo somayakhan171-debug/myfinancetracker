@@ -1,31 +1,65 @@
-# My Finance | Personal Finance Tracker
+My Finance - Personal Finance Tracker
 
-A simple and responsive personal finance tracker to manage income and expenses.
+About My Project
 
-## Features
-- Dashboard showing total income, expenses, and balance
-- Add, edit, and delete transactions
-- View recent transactions
-- Filter transactions by type
-- Monthly financial summary
-- Categories for income and expenses
-- Data saved using LocalStorage
-- Form validation
-- Myanmar Kyat (MMK) currency
+This is my personal finance tracker project. I created this website to keep track of my daily income and expenses.
 
-## Technologies Used
-- HTML
-- CSS
-- JavaScript
-- LocalStorage
+Users can add their income and expenses, edit or delete transactions, and check their remaining balance.
 
-## How to Run
-1. Download or clone this repository.
-2. Open the project folder.
-3. Open `index.html` in your web browser.
+Features
 
-## Live Demo
+View total income
+
+View total expenses
+
+View remaining balance
+
+Add new transactions
+
+Edit and delete transactions
+
+View recent transactions
+
+Filter transactions by income or expense
+
+View monthly summary
+
+Save data using LocalStorage
+
+Display amounts in Myanmar Kyat (MMK)
+
+Technologies I Used
+
+HTML
+
+CSS
+
+JavaScript
+
+LocalStorage
+
+Project Files
+
+index.html - Main page of my project
+
+style.css - Design and styling
+
+script.js - JavaScript functions
+
+How to Run the Project
+
+Download or clone this repository.
+
+Open the project folder.
+
+Open index.html using a web browser.
+
+You can start adding your income and expenses.
+
+Live Website
+
 https://somayakhan171-debug.github.io/myfinancetracker/
 
-## Author
+Author
+
 Hnin Thazin Oo
