@@ -59,7 +59,3 @@ Open index.html in your browser.
 Live Demo
 
 https://somayakhan171-debug.github.io/myfinancetracker/
-
-Author
-
-Hnin Thazin Oo
