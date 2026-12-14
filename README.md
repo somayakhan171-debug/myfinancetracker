@@ -42,7 +42,11 @@ LocalStorage
 
 Project Files
 
-FileDescriptionindex.htmlMain pagestyle.cssWebsite designscript.jsWebsite functions 
+index.html - Main page
+
+style.css - Website design
+
+script.js - Website functions
 
 How to Run
 
@@ -54,7 +58,7 @@ Open index.html in your browser.
 
 Live Demo
 
-My Finance - Live Demo
+https://somayakhan171-debug.github.io/myfinancetracker/
 
 Author
 
